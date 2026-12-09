@@ -1,0 +1,95 @@
+h2 {
+    font-size: 25px;
+    font-weight: normal;
+    text-align: center;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+main > div {
+    padding: 20px;
+    background-color: #F9F4F0;
+    border-radius: 8px;
+    font-size: 16px;
+    text-align: left;
+}
+
+main > div > a {
+    color: #809669;
+    font-size: 16px;
+}
+
+main > div > a:hover {
+    background-color: #765747;
+    color: #ffffff;
+}
+
+main > div > a:focus {
+    background-color: #765747;
+    color: #ffffff;
+}
+
+#container1{
+    background-color: #c6c1bd;
+    color: #2C3522;
+    grid-area: area1;
+    text-align: justify;
+}
+
+#container2{
+    background-color: #c6c1bd;
+    color: #2C3522;
+    grid-area: area2;
+    text-align: justify;
+}
+
+#container3{
+    background-color: #c6c1bd;
+    color: #2C3522;
+    grid-area: area3;
+    text-align: justify;
+}
+
+#container4{
+    background-color: #c6c1bd;
+    color: #2C3522;
+    grid-area: area4;
+    text-align: justify;
+}
+
+main {
+    display: grid;
+    grid-template-areas:
+        "area1"
+        "area2"
+        "area3"
+        "area4";
+        grid-template-columns: auto;
+        grid-template-rows: auto;
+        grid-gap: 20px;
+        padding: 20px;
+}
+
+@media only screen and (min-width: 768px) {
+    main {
+        grid-template-areas:
+            "area1 area2"
+            "area3 area4";
+       
+    }
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 10px;
+}
+
+footer p {
+    text-align: center;
+}
+

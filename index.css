@@ -1,0 +1,69 @@
+h2 {
+    display: none;
+}
+
+p {
+    text-align: center;
+    font-size: 14px;
+}
+
+aside {
+    font-size: 14px;
+    padding: 0px 0;
+    text-align: center;
+    width: 100%;
+}
+
+aside a {
+    color: #393837;
+    display: block;
+    padding: 8px 0;
+    width: 100%;
+}
+
+aside a:hover {
+    background-color: #8D6E63;
+    color: #fff;
+    text-decoration: none;
+}
+
+.hero{
+    width: 100%;
+    aspect-ratio: 2/1;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    inset: 0;
+}
+
+@media only screen and (min-width: 768px) {
+   main {
+    display: flex;
+    align-items: stretch;
+    gap: 16px;
+    padding: 16px;
+   }
+
+   aside {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 30%;
+   }
+}
+
+
+section {
+    width: 70%;
+}

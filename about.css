@@ -37,7 +37,7 @@ main > div > a:focus {
     background-color: #c6c1bd;
     color: #2C3522;
     grid-area: area1;
-    text-align: justify
+    text-align: left;
    
 }
 

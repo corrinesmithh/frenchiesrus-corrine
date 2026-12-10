@@ -37,7 +37,12 @@ main > div > a:focus {
     background-color: #c6c1bd;
     color: #2C3522;
     grid-area: area1;
-    text-align: justify;
+    text-align: justify
+   
+}
+
+#container1 p {
+    margin-bottom: 25px;
 }
 
 #container2{
@@ -47,6 +52,10 @@ main > div > a:focus {
     text-align: justify;
 }
 
+#container2 p {
+    margin-bottom: 25px;
+}
+
 #container3{
     background-color: #c6c1bd;
     color: #2C3522;
@@ -54,11 +63,19 @@ main > div > a:focus {
     text-align: justify;
 }
 
+#container3 p {
+    margin-bottom: 25px;
+}
+
 #container4{
     background-color: #c6c1bd;
     color: #2C3522;
     grid-area: area4;
     text-align: justify;
+}
+
+#container4 p {
+    margin-bottom: 25px;
 }
 
 main {
